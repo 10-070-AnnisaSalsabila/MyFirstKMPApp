@@ -1,3 +1,19 @@
+# Tugas Praktikum Minggu 1 - Kotlin Multiplatform
+
+Nama : Annisa Salsabila  
+NIM  : 12314070  
+
+## Deskripsi
+Aplikasi Kotlin Multiplatform sederhana menggunakan Compose Multiplatform
+dengan animasi, gambar, dan tampilan platform.
+
+## Screenshot
+<img width="361" height="473" alt="Annisa70" src="https://github.com/user-attachments/assets/39b7394f-89d8-47a9-a2c2-77bb853e944f" />
+
+
+
+
+
 This is a Kotlin Multiplatform project targeting Android, iOS, Desktop (JVM).
 
 * [/composeApp](./composeApp/src) is for code that will be shared across your Compose Multiplatform applications.
